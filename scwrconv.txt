@@ -1,0 +1,69 @@
+// sscwr Convention Karena Saya Khawatir Nanti Tidak Standard
+
+// REVISI TAMBAHAN
+// setiap call / fungsi apapun yang makai "./" harus diakhiri dengan ";"
+
+//~ SEGMENT: ATTRIBUTES
+
+.\global = {
+.\margin  // margin element
+.\padding // padding element
+}
+
+.\h1.. / .\t.. / .\l.. = {
+.\fontszs // ukuran text // dont need colors btw
+.\margin
+.\padding
+}
+
+.\l.. = {
+.\listtypes = "bullet" | "number"
+.\sep // seperations per list
+}
+
+
+//~ SEGMENT: HEADLINERS (HEADLINERS ADALAH COMMAND YANG SELALU ADA DI DEPAN DAN DILARANG DITENGAH)
+
+./title(bla bla bla) // ini title, jelas
+./pageheaderl() // header left
+./pageheaderr() // header right
+./pageheaderc() // header center
+./pagefooterl() // footer left
+./pagefooterr() // footer right
+./pagefooterc() // footer center
+
+// comment, abaikan
+
+./h1() // header 1 one line
+./h2() // header 2, one line
+// dst
+
+./t1() // template 1 one line
+./t2() // template 2, one line
+// dst
+
+./li()
+
+./start(t1) // fungsi untuk start suatu header atau template
+./end(t1) // fungsi untuk start suatu header atau template
+./set(global.margin=..., global.padding=...) // fungsi untuk mengatur properti sistem bekerja seperti global atau h1, t1 dan lainnya.
+./create(atrjal=23) // membuat attributes baru
+
+./sep() // seperator, untuk saat ini render "-" / <hr>
+
+
+
+
+//~ SEGMENT: TEXTLINERS
+
+./r(./blabalbal/bla) // ignore "./" prefix
+
+./u() // underline
+
+./b() // bold
+
+./i() // italic
+
+./c() // codes
+
+./a(link, ...) // link

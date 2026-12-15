@@ -1,0 +1,13 @@
+./set(global.margin=2.0, t2.margin=6.0);
+./set
+	(
+	t4.fontszs=6
+	);
+./set(global.padding=1.0, 
+      t3.margin=10.0,
+			l1.type=ordered, 
+			l1.fontszs=14);
+// ini wajib nolak selain ./set kah?, kayaknya jangan
+./title(KITA SEMUA SUKA BOKEP);
+./pageheaderl(ANJAY);
+./pageheaderr(OK GAS);
